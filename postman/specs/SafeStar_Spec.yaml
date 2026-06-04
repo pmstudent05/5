@@ -1,7 +1,7 @@
 openapi: 3.0.0
 info:
   title: SafeStar Service API
-  version: 1.0.0
+  version: 1.0.XX
   description: >-
     This collection contains the SafeStar Service API requests used to manage
     safety profiles, run safety scans, and generate diagnostics reports.
